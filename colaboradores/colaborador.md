@@ -11,7 +11,7 @@ que participen en el proyecto mediante Pull Requests.
 
 \## Alumnos participantes
 
-Erick y Darío.
+Erick Hernandez y Darío Palma
 
 
 
@@ -24,6 +24,4 @@ Aquí se añadirá documentación relevante.
 \## Instrucciones de instalación y configuración
 
 Aquí se añadirá información relevante.
-
-
 
